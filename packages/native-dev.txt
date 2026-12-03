@@ -1,0 +1,50 @@
+# Development Editors & Tools
+zed
+helix
+micro
+vim
+emacs
+meld
+
+# Git & GitHub
+git
+git-lfs
+github-cli
+github-desktop
+
+# Languages, Compilers & SDKs
+base-devel
+cmake
+clang
+gcc
+gdb
+dotnet-sdk
+aspnet-runtime
+jdk-openjdk
+jdk21-openjdk
+jre17-openjdk
+maven
+gradle
+python
+python-pipx
+uv
+nodejs
+npm
+
+# Containers & Databases
+podman
+podman-compose
+podman-docker
+docker-compose
+dbeaver
+sqlitebrowser
+
+# Dev Productivity & Browsers
+obsidian
+brave-bin
+firefox
+openssh
+flatpak
+
+# Gaming (sole exception requested)
+steam

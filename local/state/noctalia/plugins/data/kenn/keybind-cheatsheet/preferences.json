@@ -1,0 +1,18 @@
+{
+  "colors": {},
+  "descriptions": {
+    "hyprland|bind|ALT+SUPER|W|__lua 84|": "Wallpapers Descargados",
+    "hyprland|bind|SHIFT+SUPER|Left|__lua 34|": "Moverse al Escritorio Izquierdo",
+    "hyprland|bind|SHIFT+SUPER|Right|__lua 32|": "Moverse al Escritorio Derecho",
+    "hyprland|bind|SHIFT+SUPER|W|__lua 80|": "Brave",
+    "hyprland|bind|SUPER|E|__lua 86|": "Archivos",
+    "hyprland|bind|SUPER|Minus|__lua 71|": "Disminuir ZOOM",
+    "hyprland|bind|SUPER|Plus|__lua 72|": "Aumentar ZOOM",
+    "hyprland|bind|SUPER|Q|__lua 8|": "Cerrar Ventana",
+    "hyprland|bind|SUPER|Tab|__lua 28|": "Ver y Cambiar Escritorios",
+    "hyprland|bind|SUPER|T|__lua 76|": "Terminal",
+    "hyprland|bind|SUPER|W|__lua 82|": "Wallhaven"
+  },
+  "hidden": {},
+  "version": 1
+}

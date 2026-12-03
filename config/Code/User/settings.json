@@ -1,0 +1,33 @@
+{
+    "editor.wordWrap": "on",
+    "workbench.colorTheme": "SynthWave '84",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "jdk.telemetry.enabled": true,
+    "redhat.telemetry.enabled": true,
+    "java.jdt.ls.java.home": "/usr/lib/jvm/jdk-25.0.4.1+1",
+    "java.configuration.runtimes": [
+    
+        {
+            "name": "JavaSE-25",
+            "path": "/usr/lib/jvm/jdk-25.0.4.1+1",
+            "default": true
+        },
+        {
+            "name": "JavaSE-21",
+            "path": "/usr/lib/jvm/java-21-openjdk"
+        }
+    ],
+
+    // --- MODO PRÁCTICA: Desactivar autocompletado invasivo ---
+
+    // 1. Desactiva el texto gris predictivo (Ghost Text / Inline Suggestions)
+    "editor.inlineSuggest.enabled": false,
+
+
+    // 4. Mantiene activos los Snippets básicos (como escribir 'main' o 'sout')
+    "editor.snippetSuggestions": "inline",
+    "workbench.iconTheme": "material-icon-theme",
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "window.confirmSaveUntitledWorkspace": false
+}

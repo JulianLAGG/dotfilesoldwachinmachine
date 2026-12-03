@@ -1,0 +1,11 @@
+# Backups & OS junk
+*.bak
+*.bak.*
+*~
+.DS_Store
+
+# Never commit secrets or tokens
+.env
+*.key
+*.pem
+hosts.yml

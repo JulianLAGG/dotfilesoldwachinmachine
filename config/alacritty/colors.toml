@@ -1,0 +1,67 @@
+# Ryoku palette -> Alacritty. Rendered by matugen; do not edit.
+
+[colors.primary]
+background = '#151218'
+foreground = '#e7e0e8'
+
+[colors.cursor]
+text = '#151218'
+cursor = '#e7e0e8'
+
+[colors.vi_mode_cursor]
+text = '#151218'
+cursor = '#d4bbfc'
+
+[colors.selection]
+text = '#151218'
+background = '#d4bbfc'
+
+[colors.search.matches]
+foreground = '#151218'
+background = '#f1b7c4'
+
+[colors.search.focused_match]
+foreground = '#151218'
+background = '#d4bbfc'
+
+[colors.footer_bar]
+foreground = '#e7e0e8'
+background = '#211f24'
+
+[colors.hints.start]
+foreground = '#151218'
+background = '#f1b7c4'
+
+[colors.hints.end]
+foreground = '#151218'
+background = '#f1b7c4'
+
+[colors.normal]
+black = '#151218'
+red = '#ffb4ab'
+green = '#d4bbfc'
+yellow = '#f1b7c4'
+blue = '#cdc2db'
+magenta = '#d4bbfc'
+cyan = '#f1b7c4'
+white = '#e7e0e8'
+
+[colors.bright]
+black = '#948e99'
+red = '#ffb4ab'
+green = '#d4bbfc'
+yellow = '#f1b7c4'
+blue = '#cdc2db'
+magenta = '#d4bbfc'
+cyan = '#948e99'
+white = '#ebdcff'
+
+[colors.dim]
+black = '#151218'
+red = '#ffb4ab'
+green = '#d4bbfc'
+yellow = '#f1b7c4'
+blue = '#cdc2db'
+magenta = '#d4bbfc'
+cyan = '#f1b7c4'
+white = '#e7e0e8'

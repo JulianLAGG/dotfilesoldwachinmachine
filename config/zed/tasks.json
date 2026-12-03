@@ -1,0 +1,62 @@
+[
+  {
+    "label": ".NET: Watch Run (API Hot Reload)",
+    "command": "dotnet watch run",
+    "use_new_terminal": false,
+    "reveal": "always",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/sh",
+        "args": ["-c"]
+      }
+    }
+  },
+  {
+    "label": ".NET: Build",
+    "command": "dotnet build",
+    "use_new_terminal": false,
+    "reveal": "always",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/sh",
+        "args": ["-c"]
+      }
+    }
+  },
+  {
+    "label": ".NET: Run",
+    "command": "dotnet run",
+    "use_new_terminal": false,
+    "reveal": "always",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/sh",
+        "args": ["-c"]
+      }
+    }
+  },
+  {
+    "label": ".NET: Test",
+    "command": "dotnet test",
+    "use_new_terminal": false,
+    "reveal": "always",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/sh",
+        "args": ["-c"]
+      }
+    }
+  },
+  {
+    "label": "Java: Limpiar Caché de JDTLS",
+    "command": "rm -rf ~/.cache/jdtls-* && echo 'Caché de JDTLS eliminada exitosamente. Reinicia el servidor de lenguaje en Zed (Cmd/Ctrl+Shift+P -> restart language server).'",
+    "use_new_terminal": false,
+    "reveal": "always",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/sh",
+        "args": ["-c"]
+      }
+    }
+  }
+]

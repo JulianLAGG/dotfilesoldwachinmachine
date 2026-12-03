@@ -1,0 +1,15 @@
+# Noctalia Official Plugins
+noctalia/bongocat
+noctalia/wallhaven
+
+# Noctalia Community Plugins
+yugaaank/better-clock
+jinliu/imagemagick-clock
+tphilippot/git_companion
+kenn/keybind-cheatsheet
+oldirtty/color_picker
+fel/quill
+thepunkoff/pomodoro
+aristides/udiskie
+linux-fertxo/hyprland-visual-editor
+yuki/lunar-workspaces

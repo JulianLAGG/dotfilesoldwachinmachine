@@ -1,0 +1,8 @@
+# AUR Development Apps & Music (Sonora)
+visual-studio-code-bin
+rider
+clion
+opencode-bin
+deepseek-cli
+notion-app-enhanced
+sonora-bin

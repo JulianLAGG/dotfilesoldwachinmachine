@@ -1,0 +1,122 @@
+/* Ryoku palette -> GTK 4 / libadwaita. Rendered by matugen; do not hand-edit.
+   Two blocks ship because libadwaita 1.6+ recolours its own widgets from CSS
+   custom properties and no longer reads @define-color for them, so the :root
+   block is what actually moves the accent off stock Adwaita blue. The
+   @define-color block below is the compat path: libadwaita < 1.6 and GTK 4 apps
+   that are not libadwaita still resolve their colours through named colours, so
+   both forms are emitted and carry identical values. Roles are Material 3 names,
+   the same ones the shell paints with, so a wallpaper scheme reaches the whole
+   app suite with one shared semantics rather than a base16 approximation. */
+
+:root {
+  --accent-bg-color: #d4bbfc;
+  --accent-fg-color: #39255b;
+  --accent-color: #d4bbfc;
+  --destructive-bg-color: #ffb4ab;
+  --destructive-fg-color: #690005;
+  --destructive-color: #ffb4ab;
+  --success-bg-color: #cdc2db;
+  --success-fg-color: #342d40;
+  --success-color: #cdc2db;
+  --warning-bg-color: #f1b7c4;
+  --warning-fg-color: #4a252f;
+  --warning-color: #f1b7c4;
+  --error-bg-color: #ffb4ab;
+  --error-fg-color: #690005;
+  --error-color: #ffb4ab;
+  --window-bg-color: #151218;
+  --window-fg-color: #e7e0e8;
+  --view-bg-color: #151218;
+  --view-fg-color: #e7e0e8;
+  --headerbar-bg-color: #211f24;
+  --headerbar-fg-color: #e7e0e8;
+  --headerbar-border-color: #49454e;
+  --headerbar-backdrop-color: #151218;
+  --sidebar-bg-color: #1d1b20;
+  --sidebar-fg-color: #e7e0e8;
+  --sidebar-backdrop-color: #151218;
+  --secondary-sidebar-bg-color: #0f0d13;
+  --secondary-sidebar-fg-color: #e7e0e8;
+  --secondary-sidebar-backdrop-color: #151218;
+  --card-bg-color: #1d1b20;
+  --card-fg-color: #e7e0e8;
+  --dialog-bg-color: #2c292f;
+  --dialog-fg-color: #e7e0e8;
+  --popover-bg-color: #211f24;
+  --popover-fg-color: #e7e0e8;
+  --thumbnail-bg-color: #2c292f;
+  --thumbnail-fg-color: #e7e0e8;
+  --scrollbar-outline-color: #49454e;
+}
+
+@define-color accent_bg_color #d4bbfc;
+@define-color accent_fg_color #39255b;
+@define-color accent_color #d4bbfc;
+@define-color destructive_bg_color #ffb4ab;
+@define-color destructive_fg_color #690005;
+@define-color destructive_color #ffb4ab;
+@define-color success_bg_color #cdc2db;
+@define-color success_fg_color #342d40;
+@define-color success_color #cdc2db;
+@define-color warning_bg_color #f1b7c4;
+@define-color warning_fg_color #4a252f;
+@define-color warning_color #f1b7c4;
+@define-color error_bg_color #ffb4ab;
+@define-color error_fg_color #690005;
+@define-color error_color #ffb4ab;
+@define-color window_bg_color #151218;
+@define-color window_fg_color #e7e0e8;
+@define-color view_bg_color #151218;
+@define-color view_fg_color #e7e0e8;
+@define-color headerbar_bg_color #211f24;
+@define-color headerbar_fg_color #e7e0e8;
+@define-color headerbar_border_color #49454e;
+@define-color headerbar_backdrop_color #151218;
+@define-color sidebar_bg_color #1d1b20;
+@define-color sidebar_fg_color #e7e0e8;
+@define-color sidebar_backdrop_color #151218;
+@define-color secondary_sidebar_bg_color #0f0d13;
+@define-color secondary_sidebar_fg_color #e7e0e8;
+@define-color secondary_sidebar_backdrop_color #151218;
+@define-color card_bg_color #1d1b20;
+@define-color card_fg_color #e7e0e8;
+@define-color dialog_bg_color #2c292f;
+@define-color dialog_fg_color #e7e0e8;
+@define-color popover_bg_color #211f24;
+@define-color popover_fg_color #e7e0e8;
+@define-color thumbnail_bg_color #2c292f;
+@define-color thumbnail_fg_color #e7e0e8;
+@define-color scrollbar_outline_color #49454e;
+
+/* Shades are the palette scrim at a fixed alpha, not a flat role, because the
+   toolkit paints them as translucent overlays for edges and elevation and they
+   must read through whatever surface happens to sit beneath them. */
+@define-color shade_color alpha(#000000, 0.16);
+@define-color headerbar_shade_color alpha(#000000, 0.36);
+@define-color headerbar_darker_shade_color alpha(#000000, 0.36);
+@define-color sidebar_shade_color alpha(#000000, 0.16);
+@define-color secondary_sidebar_shade_color alpha(#000000, 0.16);
+@define-color card_shade_color alpha(#000000, 0.16);
+@define-color popover_shade_color alpha(#000000, 0.16);
+
+/* Classic GTK 3 named palette, so non-libadwaita GTK 4 apps that still read the
+   old theme_* / borders names track the scheme as well. */
+@define-color theme_bg_color #151218;
+@define-color theme_fg_color #e7e0e8;
+@define-color theme_base_color #151218;
+@define-color theme_text_color #e7e0e8;
+@define-color theme_selected_bg_color #d4bbfc;
+@define-color theme_selected_fg_color #39255b;
+@define-color theme_unfocused_bg_color #151218;
+@define-color theme_unfocused_fg_color #e7e0e8;
+@define-color theme_unfocused_base_color #151218;
+@define-color theme_unfocused_text_color #e7e0e8;
+@define-color theme_unfocused_selected_bg_color #d4bbfc;
+@define-color theme_unfocused_selected_fg_color #39255b;
+@define-color insensitive_bg_color #211f24;
+@define-color insensitive_fg_color #cbc4cf;
+@define-color insensitive_base_color #151218;
+@define-color borders #49454e;
+@define-color unfocused_borders #49454e;
+
+@import url("noctalia.css");
